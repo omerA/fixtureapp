@@ -1,6 +1,6 @@
 {
   "division": "B13CW",
-  "scraped_at": "2026-11-28T15:20:37.990098Z",
+  "scraped_at": "2026-11-29T15:23:37.948313Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -375,7 +375,7 @@
       "club": "RiverDell",
       "coach": "Sullivan",
       "draws": 1,
-      "form": "WLDWL",
+      "form": "LDWLL",
       "games": [
         {
           "date": "2026-09-12",
@@ -398,6 +398,17 @@
           "result": "L",
           "time": "02:00 PM",
           "venue_code": "NoVAL-Harr Pk School"
+        },
+        {
+          "date": "2026-11-28",
+          "game_number": "414595",
+          "goals_against": 4,
+          "goals_for": 3,
+          "opponent_club": "Vikings",
+          "opponent_raw": "Vikings-B13CW-Aschenbrand",
+          "result": "L",
+          "time": "02:45 PM",
+          "venue_code": "VIK-NVRHS Turf"
         },
         {
           "date": "2026-10-03",
@@ -455,11 +466,11 @@
           "venue_code": "RDBH-HS-Stadium"
         }
       ],
-      "goal_diff": 0,
-      "goals_against": 15,
-      "goals_for": 15,
-      "losses": 3,
-      "played": 7,
+      "goal_diff": -1,
+      "goals_against": 19,
+      "goals_for": 18,
+      "losses": 4,
+      "played": 8,
       "points": 10,
       "team_raw": "RiverDell-B13CW-Sullivan",
       "wins": 3
@@ -468,7 +479,7 @@
       "club": "Vikings",
       "coach": "Aschenbrand",
       "draws": 1,
-      "form": "LWLLL",
+      "form": "WLLLW",
       "games": [
         {
           "date": "2026-09-12",
@@ -491,6 +502,17 @@
           "result": "L",
           "time": "07:30 PM",
           "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
+          "date": "2026-11-28",
+          "game_number": "414595",
+          "goals_against": 3,
+          "goals_for": 4,
+          "opponent_club": "RiverDell",
+          "opponent_raw": "RiverDell-B13CW-Sullivan",
+          "result": "W",
+          "time": "02:45 PM",
+          "venue_code": "VIK-NVRHS Turf"
         },
         {
           "date": "2026-10-03",
@@ -559,14 +581,14 @@
           "venue_code": "NY-NR-NRSA-1"
         }
       ],
-      "goal_diff": -26,
-      "goals_against": 39,
-      "goals_for": 13,
+      "goal_diff": -25,
+      "goals_against": 42,
+      "goals_for": 17,
       "losses": 6,
-      "played": 8,
-      "points": 4,
+      "played": 9,
+      "points": 7,
       "team_raw": "Vikings-B13CW-Aschenbrand",
-      "wins": 1
+      "wins": 2
     },
     {
       "club": "NoRockland",

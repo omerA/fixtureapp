@@ -1,6 +1,6 @@
 {
   "division": "B12G",
-  "scraped_at": "2026-11-29T15:23:37.628632Z",
+  "scraped_at": "2026-11-30T18:44:17.846165Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -10,6 +10,17 @@
       "draws": 0,
       "form": "WWWWW",
       "games": [
+        {
+          "date": "2026-11-29",
+          "game_number": "416307",
+          "goals_against": 1,
+          "goals_for": 5,
+          "opponent_club": "Belleville",
+          "opponent_raw": "Belleville-B12G-Garrido",
+          "result": "W",
+          "time": "02:00 PM",
+          "venue_code": "BELLE-BellePkSm"
+        },
         {
           "date": "2026-09-12",
           "game_number": "416316",
@@ -121,14 +132,14 @@
           "venue_code": "NY-NR-NRSA-3"
         }
       ],
-      "goal_diff": 31,
-      "goals_against": 26,
-      "goals_for": 57,
+      "goal_diff": 35,
+      "goals_against": 27,
+      "goals_for": 62,
       "losses": 1,
-      "played": 10,
-      "points": 27,
+      "played": 11,
+      "points": 30,
       "team_raw": "NoRockland-B12G-Alexander",
-      "wins": 9
+      "wins": 10
     },
     {
       "club": "JerseyCity",
@@ -271,8 +282,19 @@
       "club": "Belleville",
       "coach": "Garrido",
       "draws": 1,
-      "form": "WDWWL",
+      "form": "DWWLL",
       "games": [
+        {
+          "date": "2026-11-29",
+          "game_number": "416307",
+          "goals_against": 5,
+          "goals_for": 1,
+          "opponent_club": "NoRockland",
+          "opponent_raw": "NoRockland-B12G-Alexander",
+          "result": "L",
+          "time": "02:00 PM",
+          "venue_code": "BELLE-BellePkSm"
+        },
         {
           "date": "2026-09-12",
           "game_number": "416314",
@@ -384,11 +406,11 @@
           "venue_code": "BELLE-BellePkSm"
         }
       ],
-      "goal_diff": 13,
-      "goals_against": 14,
-      "goals_for": 27,
-      "losses": 2,
-      "played": 10,
+      "goal_diff": 9,
+      "goals_against": 19,
+      "goals_for": 28,
+      "losses": 3,
+      "played": 11,
       "points": 22,
       "team_raw": "Belleville-B12G-Garrido",
       "wins": 7
@@ -397,7 +419,7 @@
       "club": "Clarkstown",
       "coach": "MongeCalderon",
       "draws": 2,
-      "form": "WDWWW",
+      "form": "DWWWW",
       "games": [
         {
           "date": "2026-09-12",
@@ -508,16 +530,27 @@
           "result": "W",
           "time": "02:00 PM",
           "venue_code": "NY-CLARK-Zukor2B"
+        },
+        {
+          "date": "2026-11-29",
+          "game_number": "417765",
+          "goals_against": 2,
+          "goals_for": 7,
+          "opponent_club": "TeaneckTravel",
+          "opponent_raw": "TeaneckTravel-B12G-Myriee",
+          "result": "W",
+          "time": "02:00 PM",
+          "venue_code": "TEANECK-VoteeSoccer"
         }
       ],
-      "goal_diff": 13,
-      "goals_against": 22,
-      "goals_for": 35,
+      "goal_diff": 18,
+      "goals_against": 24,
+      "goals_for": 42,
       "losses": 2,
-      "played": 10,
-      "points": 19,
+      "played": 11,
+      "points": 22,
       "team_raw": "Clarkstown-B12G-MongeCalderon",
-      "wins": 6
+      "wins": 7
     },
     {
       "club": "Bergenfield",
@@ -1345,8 +1378,19 @@
       "club": "TeaneckTravel",
       "coach": "Myriee",
       "draws": 1,
-      "form": "LWLLD",
+      "form": "WLLDL",
       "games": [
+        {
+          "date": "2026-11-29",
+          "game_number": "417765",
+          "goals_against": 7,
+          "goals_for": 2,
+          "opponent_club": "Clarkstown",
+          "opponent_raw": "Clarkstown-B12G-MongeCalderon",
+          "result": "L",
+          "time": "02:00 PM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
         {
           "date": "2026-10-18",
           "game_number": "417766",
@@ -1458,11 +1502,11 @@
           "venue_code": "BGFD-RoyBrown"
         }
       ],
-      "goal_diff": -31,
-      "goals_against": 46,
-      "goals_for": 15,
-      "losses": 8,
-      "played": 10,
+      "goal_diff": -36,
+      "goals_against": 53,
+      "goals_for": 17,
+      "losses": 9,
+      "played": 11,
       "points": 4,
       "team_raw": "TeaneckTravel-B12G-Myriee",
       "wins": 1

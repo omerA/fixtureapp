@@ -1,36 +1,9 @@
 {
   "division": "B11XB",
-  "scraped_at": "2026-11-29T15:23:37.070028Z",
+  "scraped_at": "2026-11-30T18:44:16.890801Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
-    {
-      "club": "Nutley",
-      "coach": "Sceppaguercio",
-      "draws": 0,
-      "form": "W",
-      "games": [
-        {
-          "date": "2026-11-08",
-          "game_number": "417934",
-          "goals_against": 0,
-          "goals_for": 4,
-          "opponent_club": "GlenRock",
-          "opponent_raw": "GlenRock-B11XB-Ramos",
-          "result": "W",
-          "time": "07:30 PM",
-          "venue_code": "SS-FaberTurfSml"
-        }
-      ],
-      "goal_diff": 4,
-      "goals_against": 0,
-      "goals_for": 4,
-      "losses": 0,
-      "played": 1,
-      "points": 3,
-      "team_raw": "Nutley-B11XB-Sceppaguercio",
-      "wins": 1
-    },
     {
       "club": "Warriors",
       "coach": "Leonard",
@@ -67,6 +40,44 @@
       "played": 2,
       "points": 3,
       "team_raw": "Warriors-B11XB-Leonard",
+      "wins": 1
+    },
+    {
+      "club": "Nutley",
+      "coach": "Sceppaguercio",
+      "draws": 0,
+      "form": "WW",
+      "games": [
+        {
+          "date": "2026-11-29",
+          "game_number": "417933",
+          "goals_against": 1,
+          "goals_for": 8,
+          "opponent_club": "GlenRock",
+          "opponent_raw": "GlenRock-B11XB-Ramos",
+          "result": "W",
+          "time": "06:30 PM",
+          "venue_code": "NUT-FatherGlotzbach2"
+        },
+        {
+          "date": "2026-11-08",
+          "game_number": "417934",
+          "goals_against": 0,
+          "goals_for": 4,
+          "opponent_club": "GlenRock",
+          "opponent_raw": "GlenRock-B11XB-Ramos",
+          "result": "W",
+          "time": "07:30 PM",
+          "venue_code": "SS-FaberTurfSml"
+        }
+      ],
+      "goal_diff": 7,
+      "goals_against": 1,
+      "goals_for": 8,
+      "losses": 0,
+      "played": 2,
+      "points": 3,
+      "team_raw": "Nutley-B11XB-Sceppaguercio",
       "wins": 1
     },
     {
@@ -241,8 +252,19 @@
       "club": "GlenRock",
       "coach": "Ramos",
       "draws": 0,
-      "form": "L",
+      "form": "LL",
       "games": [
+        {
+          "date": "2026-11-29",
+          "game_number": "417933",
+          "goals_against": 8,
+          "goals_for": 1,
+          "opponent_club": "Nutley",
+          "opponent_raw": "Nutley-B11XB-Sceppaguercio",
+          "result": "L",
+          "time": "06:30 PM",
+          "venue_code": "NUT-FatherGlotzbach2"
+        },
         {
           "date": "2026-11-08",
           "game_number": "417934",
@@ -255,11 +277,11 @@
           "venue_code": "SS-FaberTurfSml"
         }
       ],
-      "goal_diff": -4,
-      "goals_against": 4,
-      "goals_for": 0,
+      "goal_diff": -7,
+      "goals_against": 8,
+      "goals_for": 1,
       "losses": 1,
-      "played": 1,
+      "played": 2,
       "points": 0,
       "team_raw": "GlenRock-B11XB-Ramos",
       "wins": 0

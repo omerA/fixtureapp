@@ -1,6 +1,6 @@
 {
   "division": "G12XB",
-  "scraped_at": "2026-11-29T15:23:40.568376Z",
+  "scraped_at": "2026-11-30T18:44:22.801334Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -8,8 +8,19 @@
       "club": "Dragons",
       "coach": "Johnson",
       "draws": 0,
-      "form": "W",
+      "form": "WW",
       "games": [
+        {
+          "date": "2026-11-29",
+          "game_number": "418036",
+          "goals_against": 0,
+          "goals_for": 5,
+          "opponent_club": "NMKnights",
+          "opponent_raw": "NMKnights-G12XB-McAndrews",
+          "result": "W",
+          "time": "12:00 PM",
+          "venue_code": "NMilford-Williams9v9"
+        },
         {
           "date": "2026-10-26",
           "game_number": "418037",
@@ -22,11 +33,11 @@
           "venue_code": "DRAG-WestvalePkSmall"
         }
       ],
-      "goal_diff": 4,
-      "goals_against": 1,
+      "goal_diff": 5,
+      "goals_against": 0,
       "goals_for": 5,
       "losses": 0,
-      "played": 1,
+      "played": 2,
       "points": 3,
       "team_raw": "Dragons-G12XB-Johnson",
       "wins": 1
@@ -225,8 +236,19 @@
       "club": "NMKnights",
       "coach": "McAndrews",
       "draws": 0,
-      "form": "L",
+      "form": "LL",
       "games": [
+        {
+          "date": "2026-11-29",
+          "game_number": "418036",
+          "goals_against": 5,
+          "goals_for": 0,
+          "opponent_club": "Dragons",
+          "opponent_raw": "Dragons-G12XB-Johnson",
+          "result": "L",
+          "time": "12:00 PM",
+          "venue_code": "NMilford-Williams9v9"
+        },
         {
           "date": "2026-10-26",
           "game_number": "418037",
@@ -239,11 +261,11 @@
           "venue_code": "DRAG-WestvalePkSmall"
         }
       ],
-      "goal_diff": -4,
+      "goal_diff": -5,
       "goals_against": 5,
-      "goals_for": 1,
+      "goals_for": 0,
       "losses": 1,
-      "played": 1,
+      "played": 2,
       "points": 0,
       "team_raw": "NMKnights-G12XB-McAndrews",
       "wins": 0

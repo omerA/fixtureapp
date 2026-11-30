@@ -1,6 +1,6 @@
 {
   "division": "G12CW",
-  "scraped_at": "2026-11-29T15:23:40.450119Z",
+  "scraped_at": "2026-11-30T18:44:22.598794Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -134,7 +134,7 @@
       "club": "UnionCity",
       "coach": "Blanco",
       "draws": 2,
-      "form": "LWWDL",
+      "form": "WWDLW",
       "games": [
         {
           "date": "2026-09-13",
@@ -203,6 +203,17 @@
           "venue_code": "UNIONCITY-Marti"
         },
         {
+          "date": "2026-11-29",
+          "game_number": "416934",
+          "goals_against": 0,
+          "goals_for": 4,
+          "opponent_club": "GlenRidge",
+          "opponent_raw": "GlenRidge-G12CW-Deptula",
+          "result": "W",
+          "time": "05:00 PM",
+          "venue_code": "BLMFLD-LionsGate"
+        },
+        {
           "date": "2026-11-08",
           "game_number": "416939",
           "goals_against": 0,
@@ -236,14 +247,14 @@
           "venue_code": "UNIONCITY-Marti"
         }
       ],
-      "goal_diff": 16,
+      "goal_diff": 20,
       "goals_against": 11,
-      "goals_for": 27,
+      "goals_for": 31,
       "losses": 2,
-      "played": 9,
-      "points": 17,
+      "played": 10,
+      "points": 20,
       "team_raw": "UnionCity-G12CW-Blanco",
-      "wins": 5
+      "wins": 6
     },
     {
       "club": "Lakeland",
@@ -501,7 +512,7 @@
       "club": "GlenRidge",
       "coach": "Deptula",
       "draws": 0,
-      "form": "LLLWL",
+      "form": "LLWLL",
       "games": [
         {
           "date": "2026-11-14",
@@ -570,6 +581,17 @@
           "venue_code": "NMilford-Williams9v9"
         },
         {
+          "date": "2026-11-29",
+          "game_number": "416934",
+          "goals_against": 4,
+          "goals_for": 0,
+          "opponent_club": "UnionCity",
+          "opponent_raw": "UnionCity-G12CW-Blanco",
+          "result": "L",
+          "time": "05:00 PM",
+          "venue_code": "BLMFLD-LionsGate"
+        },
+        {
           "date": "2026-10-24",
           "game_number": "416937",
           "goals_against": 5,
@@ -603,11 +625,11 @@
           "venue_code": "GLENRDGE-ForestAve"
         }
       ],
-      "goal_diff": -11,
-      "goals_against": 34,
+      "goal_diff": -15,
+      "goals_against": 38,
       "goals_for": 23,
-      "losses": 6,
-      "played": 9,
+      "losses": 7,
+      "played": 10,
       "points": 9,
       "team_raw": "GlenRidge-G12CW-Deptula",
       "wins": 3

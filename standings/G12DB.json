@@ -1,6 +1,6 @@
 {
   "division": "G12DB",
-  "scraped_at": "2026-11-29T15:23:40.497274Z",
+  "scraped_at": "2026-11-30T18:44:22.680109Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -8,7 +8,7 @@
       "club": "Hotspur",
       "coach": "DeRosa",
       "draws": 0,
-      "form": "WLWWW",
+      "form": "LWWWW",
       "games": [
         {
           "date": "2026-11-15",
@@ -88,6 +88,17 @@
           "venue_code": "HOT-AdornoLower"
         },
         {
+          "date": "2026-11-29",
+          "game_number": "416958",
+          "goals_against": 1,
+          "goals_for": 3,
+          "opponent_club": "Mahwah",
+          "opponent_raw": "Mahwah-G12DB-Cullaro",
+          "result": "W",
+          "time": "10:00 AM",
+          "venue_code": "MAHWAH-CSF"
+        },
+        {
           "date": "2026-10-25",
           "game_number": "416962",
           "goals_against": 0,
@@ -110,20 +121,20 @@
           "venue_code": "HOT-AdornoLower"
         }
       ],
-      "goal_diff": 21,
-      "goals_against": 10,
-      "goals_for": 31,
+      "goal_diff": 23,
+      "goals_against": 11,
+      "goals_for": 34,
       "losses": 1,
-      "played": 9,
-      "points": 24,
+      "played": 10,
+      "points": 27,
       "team_raw": "Hotspur-G12DB-DeRosa",
-      "wins": 8
+      "wins": 9
     },
     {
       "club": "Mahwah",
       "coach": "Cullaro",
       "draws": 1,
-      "form": "WDWWL",
+      "form": "DWWLL",
       "games": [
         {
           "date": "2026-11-20",
@@ -203,6 +214,17 @@
           "venue_code": "Haledon-Rec-Field"
         },
         {
+          "date": "2026-11-29",
+          "game_number": "416958",
+          "goals_against": 3,
+          "goals_for": 1,
+          "opponent_club": "Hotspur",
+          "opponent_raw": "Hotspur-G12DB-DeRosa",
+          "result": "L",
+          "time": "10:00 AM",
+          "venue_code": "MAHWAH-CSF"
+        },
+        {
           "date": "2026-10-25",
           "game_number": "416961",
           "goals_against": 0,
@@ -225,11 +247,11 @@
           "venue_code": "MAR-VetsFld2"
         }
       ],
-      "goal_diff": 24,
-      "goals_against": 15,
-      "goals_for": 39,
-      "losses": 2,
-      "played": 9,
+      "goal_diff": 22,
+      "goals_against": 18,
+      "goals_for": 40,
+      "losses": 3,
+      "played": 10,
       "points": 19,
       "team_raw": "Mahwah-G12DB-Cullaro",
       "wins": 6

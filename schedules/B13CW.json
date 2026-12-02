@@ -1,13 +1,6 @@
 {
   "division": "B13CW",
   "fields": {
-    "1111": {
-      "address": "PO Box, HoHpKus, NJ 07423",
-      "comments": "",
-      "details": "NO-LIGHTS \u2014 ARTIFICIAL",
-      "name": "TBS Postponed",
-      "size": "Both (Small & Large)"
-    },
     "1121": {
       "address": "330 River Rd, New Milford, NJ 07646",
       "comments": "11v11",
@@ -63,6 +56,13 @@
       "details": "NO-LIGHTS \u2014 GRASS",
       "name": "Harrington Park School",
       "size": "Large Field (11 vs 11)"
+    },
+    "641": {
+      "address": "900 Ridgewood Avenue, Oradell, NJ 07649",
+      "comments": "",
+      "details": "LIGHTS \u2014 ARTIFICIAL",
+      "name": "Doug Parcells Athletic Complex South",
+      "size": "Both (Small & Large)"
     },
     "684": {
       "address": "1129 Palisades Ave, Teaneck, NJ 07666",
@@ -485,21 +485,6 @@
       "time": "01:00 PM"
     },
     {
-      "away_club": "NoValley",
-      "away_score": null,
-      "away_team": "NoValley-B13CW-Birnie",
-      "date": "2026-11-20",
-      "division": "B13CW",
-      "field": "TBS Postponed",
-      "field_id": "1111",
-      "game_id": "415826",
-      "home_club": "RiverDell",
-      "home_score": null,
-      "home_team": "RiverDell-B13CW-Sullivan",
-      "is_upcoming": true,
-      "time": "12:00 AM"
-    },
-    {
       "away_club": "NMKnights",
       "away_score": 3,
       "away_team": "NMKnights-B13CW-Tramontano",
@@ -543,8 +528,23 @@
       "home_team": "RiverDell-B13CW-Sullivan",
       "is_upcoming": false,
       "time": "09:00 AM"
+    },
+    {
+      "away_club": "NoValley",
+      "away_score": null,
+      "away_team": "NoValley-B13CW-Birnie",
+      "date": "2026-12-02",
+      "division": "B13CW",
+      "field": "Doug Parcells Athletic Complex South",
+      "field_id": "641",
+      "game_id": "415826",
+      "home_club": "RiverDell",
+      "home_score": null,
+      "home_team": "RiverDell-B13CW-Sullivan",
+      "is_upcoming": true,
+      "time": "07:00 PM"
     }
   ],
-  "scraped_at": "2026-11-30T18:47:21.143624Z",
+  "scraped_at": "2026-12-02T01:39:45.730079Z",
   "source_url": "https://www.ncsanj.com/gameSchedule.cfm"
 }

@@ -8,13 +8,6 @@
       "name": "Clifton Sports",
       "size": "Both (Small & Large)"
     },
-    "1111": {
-      "address": "PO Box, HoHpKus, NJ 07423",
-      "comments": "",
-      "details": "NO-LIGHTS \u2014 ARTIFICIAL",
-      "name": "TBS Postponed",
-      "size": "Both (Small & Large)"
-    },
     "1162": {
       "address": "19 Zukor Road, New City, NY 10956",
       "comments": "",
@@ -98,6 +91,13 @@
       "details": "LIGHTS \u2014 ARTIFICIAL",
       "name": "River Dell High School - Stadium",
       "size": "Large Field (11 vs 11)"
+    },
+    "354": {
+      "address": "PO Box 26, Ho Ho Kus, NJ 07423",
+      "comments": "",
+      "details": "NO-LIGHTS \u2014 GRASS",
+      "name": "AGREE NO PLAY",
+      "size": "Both (Small & Large)"
     },
     "464": {
       "address": "504 S. Center Street, Orange, NJ 07019",
@@ -1040,8 +1040,8 @@
       "away_team": "CougarSC-B13F-Ravano",
       "date": "2026-11-21",
       "division": "B13F",
-      "field": "TBS Postponed",
-      "field_id": "1111",
+      "field": "AGREE NO PLAY",
+      "field_id": "354",
       "game_id": "416423",
       "home_club": "RiverDell",
       "home_score": null,
@@ -1155,6 +1155,6 @@
       "time": "07:00 PM"
     }
   ],
-  "scraped_at": "2026-11-30T18:47:29.711415Z",
+  "scraped_at": "2026-12-02T01:39:54.395115Z",
   "source_url": "https://www.ncsanj.com/gameSchedule.cfm"
 }

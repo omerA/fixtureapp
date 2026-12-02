@@ -57,13 +57,6 @@
       "name": "Lincoln Field 7V7 - West Orange High School",
       "size": "Small Field (8 vs 8)"
     },
-    "194": {
-      "address": "PO Box 26, Ho-Ho-Kus, NJ 07423",
-      "comments": "",
-      "details": "NO-LIGHTS \u2014 GRASS",
-      "name": "To Be Scheduled-Rain or Snow",
-      "size": "Both (Small & Large)"
-    },
     "221": {
       "address": "62 Orchard Road, Maplewood, NJ 07040",
       "comments": "",
@@ -218,21 +211,6 @@
       "home_team": "Maroons-G10E-vanGulik",
       "is_upcoming": false,
       "time": "05:00 PM"
-    },
-    {
-      "away_club": "Thistle",
-      "away_score": null,
-      "away_team": "Thistle-G10E-Millar",
-      "date": "2026-09-27",
-      "division": "G10E",
-      "field": "To Be Scheduled-Rain or Snow",
-      "field_id": "194",
-      "game_id": "414903",
-      "home_club": "HobUtd",
-      "home_score": null,
-      "home_team": "HobUtd-G10E-Grimm",
-      "is_upcoming": true,
-      "time": "12:00 AM"
     },
     {
       "away_club": "ElmwoodPk",
@@ -745,21 +723,6 @@
       "time": "07:00 PM"
     },
     {
-      "away_club": "Clarkstown",
-      "away_score": 1,
-      "away_team": "Clarkstown-G10E-Allen",
-      "date": "2026-11-15",
-      "division": "G10E",
-      "field": "O'Connor Field 2",
-      "field_id": "756",
-      "game_id": "415071",
-      "home_club": "WOrange",
-      "home_score": 2,
-      "home_team": "WOrange-G10E-Mault",
-      "is_upcoming": false,
-      "time": "09:00 AM"
-    },
-    {
       "away_club": "ElmwoodPk",
       "away_score": 5,
       "away_team": "ElmwoodPk-G10E-Meneses",
@@ -771,6 +734,21 @@
       "home_club": "Emerson",
       "home_score": 0,
       "home_team": "Emerson-G10E-Timmerman",
+      "is_upcoming": false,
+      "time": "09:00 AM"
+    },
+    {
+      "away_club": "Clarkstown",
+      "away_score": 1,
+      "away_team": "Clarkstown-G10E-Allen",
+      "date": "2026-11-15",
+      "division": "G10E",
+      "field": "O'Connor Field 2",
+      "field_id": "756",
+      "game_id": "415071",
+      "home_club": "WOrange",
+      "home_score": 2,
+      "home_team": "WOrange-G10E-Mault",
       "is_upcoming": false,
       "time": "09:00 AM"
     },
@@ -878,8 +856,23 @@
       "home_team": "Vikings-G10E-Martin",
       "is_upcoming": false,
       "time": "03:00 PM"
+    },
+    {
+      "away_club": "Thistle",
+      "away_score": null,
+      "away_team": "Thistle-G10E-Millar",
+      "date": "2026-12-02",
+      "division": "G10E",
+      "field": "1600 Park",
+      "field_id": "1140",
+      "game_id": "414903",
+      "home_club": "HobUtd",
+      "home_score": null,
+      "home_team": "HobUtd-G10E-Grimm",
+      "is_upcoming": true,
+      "time": "06:30 PM"
     }
   ],
-  "scraped_at": "2026-11-30T18:48:50.547439Z",
+  "scraped_at": "2026-12-02T01:41:15.643237Z",
   "source_url": "https://www.ncsanj.com/gameSchedule.cfm"
 }

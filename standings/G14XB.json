@@ -1,6 +1,6 @@
 {
   "division": "G14XB",
-  "scraped_at": "2026-11-30T18:44:23.798977Z",
+  "scraped_at": "2026-12-02T01:36:47.242201Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -8,8 +8,19 @@
       "club": "NMKnights",
       "coach": "Regas",
       "draws": 0,
-      "form": "W",
+      "form": "WW",
       "games": [
+        {
+          "date": "2026-11-30",
+          "game_number": "417965",
+          "goals_against": 0,
+          "goals_for": 7,
+          "opponent_club": "Montclair",
+          "opponent_raw": "Montclair-G14XB-Lehman",
+          "result": "W",
+          "time": "06:30 PM",
+          "venue_code": "NMilford-NMHS-Main"
+        },
         {
           "date": "2026-10-12",
           "game_number": "417966",
@@ -22,11 +33,11 @@
           "venue_code": "MONT-BrookdaleStad"
         }
       ],
-      "goal_diff": 5,
+      "goal_diff": 7,
       "goals_against": 0,
-      "goals_for": 5,
+      "goals_for": 7,
       "losses": 0,
-      "played": 1,
+      "played": 2,
       "points": 3,
       "team_raw": "NMKnights-G14XB-Regas",
       "wins": 1
@@ -70,6 +81,44 @@
       "wins": 1
     },
     {
+      "club": "FairLawnAllSports",
+      "coach": "Puzino",
+      "draws": 0,
+      "form": "DW",
+      "games": [
+        {
+          "date": "2026-11-30",
+          "game_number": "417967",
+          "goals_against": 1,
+          "goals_for": 4,
+          "opponent_club": "NMKnights",
+          "opponent_raw": "NMKnights-G14XB-Anderson",
+          "result": "W",
+          "time": "07:00 PM",
+          "venue_code": "FL-FLHS Turf"
+        },
+        {
+          "date": "2026-11-23",
+          "game_number": "417968",
+          "goals_against": 1,
+          "goals_for": 1,
+          "opponent_club": "NMKnights",
+          "opponent_raw": "NMKnights-G14XB-Anderson",
+          "result": "D",
+          "time": "08:00 PM",
+          "venue_code": "NMilford-NMHS-Main"
+        }
+      ],
+      "goal_diff": 3,
+      "goals_against": 1,
+      "goals_for": 4,
+      "losses": 0,
+      "played": 2,
+      "points": 3,
+      "team_raw": "FairLawnAllSports-G14XB-Puzino",
+      "wins": 1
+    },
+    {
       "club": "NoRockland",
       "coach": "Barrios",
       "draws": 0,
@@ -108,60 +157,6 @@
       "wins": 1
     },
     {
-      "club": "FairLawnAllSports",
-      "coach": "Puzino",
-      "draws": 1,
-      "form": "D",
-      "games": [
-        {
-          "date": "2026-11-23",
-          "game_number": "417968",
-          "goals_against": 1,
-          "goals_for": 1,
-          "opponent_club": "NMKnights",
-          "opponent_raw": "NMKnights-G14XB-Anderson",
-          "result": "D",
-          "time": "08:00 PM",
-          "venue_code": "NMilford-NMHS-Main"
-        }
-      ],
-      "goal_diff": 0,
-      "goals_against": 1,
-      "goals_for": 1,
-      "losses": 0,
-      "played": 1,
-      "points": 1,
-      "team_raw": "FairLawnAllSports-G14XB-Puzino",
-      "wins": 0
-    },
-    {
-      "club": "NMKnights",
-      "coach": "Anderson",
-      "draws": 1,
-      "form": "D",
-      "games": [
-        {
-          "date": "2026-11-23",
-          "game_number": "417968",
-          "goals_against": 1,
-          "goals_for": 1,
-          "opponent_club": "FairLawnAllSports",
-          "opponent_raw": "FairLawnAllSports-G14XB-Puzino",
-          "result": "D",
-          "time": "08:00 PM",
-          "venue_code": "NMilford-NMHS-Main"
-        }
-      ],
-      "goal_diff": 0,
-      "goals_against": 1,
-      "goals_for": 1,
-      "losses": 0,
-      "played": 1,
-      "points": 1,
-      "team_raw": "NMKnights-G14XB-Anderson",
-      "wins": 0
-    },
-    {
       "club": "NoBergen",
       "coach": "Murillo",
       "draws": 0,
@@ -197,6 +192,44 @@
       "played": 2,
       "points": 0,
       "team_raw": "NoBergen-G14XB-Murillo",
+      "wins": 0
+    },
+    {
+      "club": "NMKnights",
+      "coach": "Anderson",
+      "draws": 0,
+      "form": "DL",
+      "games": [
+        {
+          "date": "2026-11-30",
+          "game_number": "417967",
+          "goals_against": 4,
+          "goals_for": 1,
+          "opponent_club": "FairLawnAllSports",
+          "opponent_raw": "FairLawnAllSports-G14XB-Puzino",
+          "result": "L",
+          "time": "07:00 PM",
+          "venue_code": "FL-FLHS Turf"
+        },
+        {
+          "date": "2026-11-23",
+          "game_number": "417968",
+          "goals_against": 1,
+          "goals_for": 1,
+          "opponent_club": "FairLawnAllSports",
+          "opponent_raw": "FairLawnAllSports-G14XB-Puzino",
+          "result": "D",
+          "time": "08:00 PM",
+          "venue_code": "NMilford-NMHS-Main"
+        }
+      ],
+      "goal_diff": -3,
+      "goals_against": 4,
+      "goals_for": 1,
+      "losses": 1,
+      "played": 2,
+      "points": 0,
+      "team_raw": "NMKnights-G14XB-Anderson",
       "wins": 0
     },
     {
@@ -241,8 +274,19 @@
       "club": "Montclair",
       "coach": "Lehman",
       "draws": 0,
-      "form": "L",
+      "form": "LL",
       "games": [
+        {
+          "date": "2026-11-30",
+          "game_number": "417965",
+          "goals_against": 7,
+          "goals_for": 0,
+          "opponent_club": "NMKnights",
+          "opponent_raw": "NMKnights-G14XB-Regas",
+          "result": "L",
+          "time": "06:30 PM",
+          "venue_code": "NMilford-NMHS-Main"
+        },
         {
           "date": "2026-10-12",
           "game_number": "417966",
@@ -255,11 +299,11 @@
           "venue_code": "MONT-BrookdaleStad"
         }
       ],
-      "goal_diff": -5,
-      "goals_against": 5,
+      "goal_diff": -7,
+      "goals_against": 7,
       "goals_for": 0,
       "losses": 1,
-      "played": 1,
+      "played": 2,
       "points": 0,
       "team_raw": "Montclair-G14XB-Lehman",
       "wins": 0

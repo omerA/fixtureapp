@@ -1,6 +1,6 @@
 {
   "division": "B13F",
-  "scraped_at": "2026-12-02T01:36:42.215082Z",
+  "scraped_at": "2026-12-03T06:38:07.882828Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -145,7 +145,7 @@
       "club": "Dumont",
       "coach": "Zotaj",
       "draws": 0,
-      "form": "LWWWW",
+      "form": "WWWWL",
       "games": [
         {
           "date": "2026-10-31",
@@ -236,6 +236,17 @@
           "venue_code": "DUM-HS"
         },
         {
+          "date": "2026-12-02",
+          "game_number": "416415",
+          "goals_against": 2,
+          "goals_for": 1,
+          "opponent_club": "Broncos",
+          "opponent_raw": "Broncos-B13F-Chaves",
+          "result": "L",
+          "time": "07:00 PM",
+          "venue_code": "DUM-HS"
+        },
+        {
           "date": "2026-11-21",
           "game_number": "416421",
           "goals_against": 5,
@@ -258,11 +269,11 @@
           "venue_code": "DUM-HS"
         }
       ],
-      "goal_diff": 39,
-      "goals_against": 17,
-      "goals_for": 56,
-      "losses": 1,
-      "played": 10,
+      "goal_diff": 38,
+      "goals_against": 19,
+      "goals_for": 57,
+      "losses": 2,
+      "played": 11,
       "points": 27,
       "team_raw": "Dumont-B13F-Zotaj",
       "wins": 9
@@ -1482,7 +1493,7 @@
       "club": "Broncos",
       "coach": "Chaves",
       "draws": 1,
-      "form": "LWWWL",
+      "form": "WWWLW",
       "games": [
         {
           "date": "2026-10-04",
@@ -1573,6 +1584,17 @@
           "venue_code": "CLIF-Latteri"
         },
         {
+          "date": "2026-12-02",
+          "game_number": "416415",
+          "goals_against": 1,
+          "goals_for": 2,
+          "opponent_club": "Dumont",
+          "opponent_raw": "Dumont-B13F-Zotaj",
+          "result": "W",
+          "time": "07:00 PM",
+          "venue_code": "DUM-HS"
+        },
+        {
           "date": "2026-11-21",
           "game_number": "416424",
           "goals_against": 2,
@@ -1595,14 +1617,14 @@
           "venue_code": "NY-CLARK-ZukorMain"
         }
       ],
-      "goal_diff": 24,
-      "goals_against": 12,
-      "goals_for": 36,
+      "goal_diff": 25,
+      "goals_against": 13,
+      "goals_for": 38,
       "losses": 3,
-      "played": 10,
-      "points": 19,
+      "played": 11,
+      "points": 22,
       "team_raw": "Broncos-B13F-Chaves",
-      "wins": 6
+      "wins": 7
     }
   ]
 }

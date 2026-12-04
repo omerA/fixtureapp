@@ -1,6 +1,6 @@
 {
   "division": "G13C",
-  "scraped_at": "2026-12-03T06:38:10.440965Z",
+  "scraped_at": "2026-12-04T14:37:16.261391Z",
   "season": "2026-fall",
   "source_url": "https://www.ncsanj.com/standings.cfm",
   "teams": [
@@ -53,6 +53,17 @@
           "result": "D",
           "time": "03:00 PM",
           "venue_code": "RYSA-MBS"
+        },
+        {
+          "date": "2026-10-18",
+          "game_number": "415178",
+          "goals_against": 1,
+          "goals_for": 8,
+          "opponent_club": "GlobalJC",
+          "opponent_raw": "GlobalJC-G13C-Charoth",
+          "result": "W",
+          "time": "03:15 PM",
+          "venue_code": "JC-Gateway-New"
         },
         {
           "date": "2026-10-25",
@@ -110,14 +121,14 @@
           "venue_code": "RYSA-FAMS"
         }
       ],
-      "goal_diff": 24,
-      "goals_against": 7,
-      "goals_for": 31,
+      "goal_diff": 31,
+      "goals_against": 8,
+      "goals_for": 39,
       "losses": 0,
-      "played": 9,
-      "points": 25,
+      "played": 10,
+      "points": 28,
       "team_raw": "RYSA-G13C-Deubel",
-      "wins": 8
+      "wins": 9
     },
     {
       "club": "Lyndhurst",
@@ -361,6 +372,132 @@
       "wins": 5
     },
     {
+      "club": "TeaneckFC",
+      "coach": "Valle",
+      "draws": 0,
+      "form": "WLWWL",
+      "games": [
+        {
+          "date": "2026-10-08",
+          "game_number": "415168",
+          "goals_against": 7,
+          "goals_for": 0,
+          "opponent_club": "RYSA",
+          "opponent_raw": "RYSA-G13C-Deubel",
+          "result": "L",
+          "time": "07:00 PM",
+          "venue_code": "RYSA-OakMuni"
+        },
+        {
+          "date": "2026-11-19",
+          "game_number": "415171",
+          "goals_against": 0,
+          "goals_for": 1,
+          "opponent_club": "GlobalJC",
+          "opponent_raw": "GlobalJC-G13C-Charoth",
+          "result": "W",
+          "time": "06:00 PM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
+          "date": "2026-10-22",
+          "game_number": "415174",
+          "goals_against": 5,
+          "goals_for": 1,
+          "opponent_club": "Lyndhurst",
+          "opponent_raw": "Lyndhurst-G13C-Gonzalez",
+          "result": "L",
+          "time": "06:30 PM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
+          "date": "2026-10-15",
+          "game_number": "415176",
+          "goals_against": 3,
+          "goals_for": 1,
+          "opponent_club": "Fairview",
+          "opponent_raw": "Fairview-G13C-Macias",
+          "result": "L",
+          "time": "06:00 PM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
+          "date": "2026-10-18",
+          "game_number": "415180",
+          "goals_against": 1,
+          "goals_for": 0,
+          "opponent_club": "Ajax",
+          "opponent_raw": "Ajax-G13C-Jackson",
+          "result": "L",
+          "time": "11:30 AM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
+          "date": "2026-10-25",
+          "game_number": "415183",
+          "goals_against": 2,
+          "goals_for": 1,
+          "opponent_club": "RYSA",
+          "opponent_raw": "RYSA-G13C-Deubel",
+          "result": "L",
+          "time": "11:00 AM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
+          "date": "2026-11-01",
+          "game_number": "415185",
+          "goals_against": 1,
+          "goals_for": 3,
+          "opponent_club": "GlobalJC",
+          "opponent_raw": "GlobalJC-G13C-Charoth",
+          "result": "W",
+          "time": "03:00 PM",
+          "venue_code": "JC-Gateway-New"
+        },
+        {
+          "date": "2026-11-08",
+          "game_number": "415189",
+          "goals_against": 5,
+          "goals_for": 1,
+          "opponent_club": "Lyndhurst",
+          "opponent_raw": "Lyndhurst-G13C-Gonzalez",
+          "result": "L",
+          "time": "09:00 AM",
+          "venue_code": "LYND-RecCtrFld1"
+        },
+        {
+          "date": "2026-11-15",
+          "game_number": "415192",
+          "goals_against": 0,
+          "goals_for": 7,
+          "opponent_club": "Fairview",
+          "opponent_raw": "Fairview-G13C-Macias",
+          "result": "W",
+          "time": "09:00 AM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
+          "date": "2026-11-22",
+          "game_number": "415193",
+          "goals_against": 5,
+          "goals_for": 1,
+          "opponent_club": "Ajax",
+          "opponent_raw": "Ajax-G13C-Jackson",
+          "result": "L",
+          "time": "02:00 PM",
+          "venue_code": "AJAX-MPHS-Stadium"
+        }
+      ],
+      "goal_diff": -13,
+      "goals_against": 29,
+      "goals_for": 16,
+      "losses": 7,
+      "played": 10,
+      "points": 9,
+      "team_raw": "TeaneckFC-G13C-Valle",
+      "wins": 3
+    },
+    {
       "club": "Fairview",
       "coach": "Macias",
       "draws": 0,
@@ -487,121 +624,6 @@
       "wins": 2
     },
     {
-      "club": "TeaneckFC",
-      "coach": "Valle",
-      "draws": 0,
-      "form": "LWLWL",
-      "games": [
-        {
-          "date": "2026-10-08",
-          "game_number": "415168",
-          "goals_against": 7,
-          "goals_for": 0,
-          "opponent_club": "RYSA",
-          "opponent_raw": "RYSA-G13C-Deubel",
-          "result": "L",
-          "time": "07:00 PM",
-          "venue_code": "RYSA-OakMuni"
-        },
-        {
-          "date": "2026-10-22",
-          "game_number": "415174",
-          "goals_against": 5,
-          "goals_for": 1,
-          "opponent_club": "Lyndhurst",
-          "opponent_raw": "Lyndhurst-G13C-Gonzalez",
-          "result": "L",
-          "time": "06:30 PM",
-          "venue_code": "TEANECK-VoteeSoccer"
-        },
-        {
-          "date": "2026-10-15",
-          "game_number": "415176",
-          "goals_against": 3,
-          "goals_for": 1,
-          "opponent_club": "Fairview",
-          "opponent_raw": "Fairview-G13C-Macias",
-          "result": "L",
-          "time": "06:00 PM",
-          "venue_code": "TEANECK-VoteeSoccer"
-        },
-        {
-          "date": "2026-10-18",
-          "game_number": "415180",
-          "goals_against": 1,
-          "goals_for": 0,
-          "opponent_club": "Ajax",
-          "opponent_raw": "Ajax-G13C-Jackson",
-          "result": "L",
-          "time": "11:30 AM",
-          "venue_code": "TEANECK-VoteeSoccer"
-        },
-        {
-          "date": "2026-10-25",
-          "game_number": "415183",
-          "goals_against": 2,
-          "goals_for": 1,
-          "opponent_club": "RYSA",
-          "opponent_raw": "RYSA-G13C-Deubel",
-          "result": "L",
-          "time": "11:00 AM",
-          "venue_code": "TEANECK-VoteeSoccer"
-        },
-        {
-          "date": "2026-11-01",
-          "game_number": "415185",
-          "goals_against": 1,
-          "goals_for": 3,
-          "opponent_club": "GlobalJC",
-          "opponent_raw": "GlobalJC-G13C-Charoth",
-          "result": "W",
-          "time": "03:00 PM",
-          "venue_code": "JC-Gateway-New"
-        },
-        {
-          "date": "2026-11-08",
-          "game_number": "415189",
-          "goals_against": 5,
-          "goals_for": 1,
-          "opponent_club": "Lyndhurst",
-          "opponent_raw": "Lyndhurst-G13C-Gonzalez",
-          "result": "L",
-          "time": "09:00 AM",
-          "venue_code": "LYND-RecCtrFld1"
-        },
-        {
-          "date": "2026-11-15",
-          "game_number": "415192",
-          "goals_against": 0,
-          "goals_for": 7,
-          "opponent_club": "Fairview",
-          "opponent_raw": "Fairview-G13C-Macias",
-          "result": "W",
-          "time": "09:00 AM",
-          "venue_code": "TEANECK-VoteeSoccer"
-        },
-        {
-          "date": "2026-11-22",
-          "game_number": "415193",
-          "goals_against": 5,
-          "goals_for": 1,
-          "opponent_club": "Ajax",
-          "opponent_raw": "Ajax-G13C-Jackson",
-          "result": "L",
-          "time": "02:00 PM",
-          "venue_code": "AJAX-MPHS-Stadium"
-        }
-      ],
-      "goal_diff": -14,
-      "goals_against": 29,
-      "goals_for": 15,
-      "losses": 7,
-      "played": 9,
-      "points": 6,
-      "team_raw": "TeaneckFC-G13C-Valle",
-      "wins": 2
-    },
-    {
       "club": "GlobalJC",
       "coach": "Charoth",
       "draws": 0,
@@ -619,6 +641,17 @@
           "venue_code": "JC-Gateway-New"
         },
         {
+          "date": "2026-11-19",
+          "game_number": "415171 (F)",
+          "goals_against": 1,
+          "goals_for": 0,
+          "opponent_club": "TeaneckFC",
+          "opponent_raw": "TeaneckFC-G13C-Valle",
+          "result": "L",
+          "time": "06:00 PM",
+          "venue_code": "TEANECK-VoteeSoccer"
+        },
+        {
           "date": "2026-10-04",
           "game_number": "415177",
           "goals_against": 4,
@@ -628,6 +661,17 @@
           "result": "L",
           "time": "01:30 PM",
           "venue_code": "LYND-RecCtrFld1"
+        },
+        {
+          "date": "2026-10-18",
+          "game_number": "415178",
+          "goals_against": 8,
+          "goals_for": 1,
+          "opponent_club": "RYSA",
+          "opponent_raw": "RYSA-G13C-Deubel",
+          "result": "L",
+          "time": "03:15 PM",
+          "venue_code": "JC-Gateway-New"
         },
         {
           "date": "2026-10-25",
@@ -685,11 +729,11 @@
           "venue_code": "RYSA-FAMS"
         }
       ],
-      "goal_diff": -20,
-      "goals_against": 29,
-      "goals_for": 9,
-      "losses": 6,
-      "played": 7,
+      "goal_diff": -28,
+      "goals_against": 38,
+      "goals_for": 10,
+      "losses": 8,
+      "played": 9,
       "points": 3,
       "team_raw": "GlobalJC-G13C-Charoth",
       "wins": 1
